@@ -367,7 +367,7 @@ export default function App() {
       },
       kytyps5: {
         id: 'kytyps5',
-        status: false,
+        status: true,
         installed: undefined,
         name: 'KytyPS5',
         platforms: 'PlayStation 5',
@@ -458,7 +458,7 @@ export default function App() {
         status: true,
         name: 'ShadPS4',
       },
-      kytyps5: { id: 'kytyps5', status: false, name: 'KytyPS5' },
+      kytyps5: { id: 'kytyps5', status: true, name: 'KytyPS5' },
       zsnes: { id: 'zsnes', status: false, name: 'SUPER ZSNES' },
       supermodel: { id: 'supermodel', status: true, name: 'Supermodel' },
       vita3k: { id: 'vita3k', status: true, name: 'Vita3K' },
