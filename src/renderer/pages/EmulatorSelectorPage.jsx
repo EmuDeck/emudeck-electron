@@ -39,6 +39,8 @@ import {
   imgmodel2,
   imgbigpemu,
   imgshadps4,
+  imgkytyps5,
+  imgzsnes,
 } from 'components/utils/images/images';
 
 const images = {
@@ -72,6 +74,8 @@ const images = {
   model2: imgmodel2,
   bigpemu: imgbigpemu,
   shadps4: imgshadps4,
+  kytyps5: imgkytyps5,
+  zsnes: imgzsnes,
 };
 
 function EmulatorSelectorPage() {

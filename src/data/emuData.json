@@ -497,5 +497,27 @@
     "bios": [],
     "systems": "Playstation 4",
     "hotkeys": {}
+  },
+  "kytyps5": {
+    "id": "kytyps5",
+    "name": "KytyPS5",
+    "code": "KYTYPS5",
+    "wiki": "",
+    "description": "KytyPS5 is a PlayStation 5 emulator.",
+    "special_configuration": "",
+    "bios": [],
+    "systems": "PlayStation 5",
+    "hotkeys": {}
+  },
+  "zsnes": {
+    "id": "zsnes",
+    "name": "SUPER ZSNES",
+    "code": "ZSNES",
+    "wiki": "",
+    "description": "SUPER ZSNES is a Super Nintendo emulator.",
+    "special_configuration": "",
+    "bios": [],
+    "systems": "Super Nintendo",
+    "hotkeys": {}
   }
 }
