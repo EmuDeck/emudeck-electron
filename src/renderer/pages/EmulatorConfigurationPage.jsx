@@ -40,6 +40,8 @@ import {
   imgmelonds,
   imgmgba,
   imgshadps4,
+  imgkytyps5,
+  imgzsnes,
 } from 'components/utils/images/images';
 
 const images = {
@@ -74,6 +76,8 @@ const images = {
   xenia: imgxenia,
   pegasus: imgFrontPegasus,
   shadps4: imgshadps4,
+  kytyps5: imgkytyps5,
+  zsnes: imgzsnes,
 };
 
 function EmulatorConfigurationPage() {

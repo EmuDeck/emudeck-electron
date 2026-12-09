@@ -46,6 +46,8 @@ import {
   imgbigpemu,
   imgFrontPegasus,
   imgshadps4,
+  imgkytyps5,
+  imgzsnes,
 } from 'components/utils/images/images';
 import {
   iconSuccess,
@@ -100,6 +102,8 @@ const images = {
   bigpemu: imgbigpemu,
   pegasus: imgFrontPegasus,
   shadps4: imgshadps4,
+  kytyps5: imgkytyps5,
+  zsnes: imgzsnes,
 };
 
 function ManageEmulatorsPage() {

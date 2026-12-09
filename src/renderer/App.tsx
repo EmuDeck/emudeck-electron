@@ -150,6 +150,8 @@ export default function App() {
     mgba: { id: 'mgba', code: 'mGBA', version: 0 },
     ares: { id: 'ares', code: 'ares', version: 0 },
     shadps4: { id: 'shadps4', code: 'ShadPS4', version: 0 },
+    kytyps5: { id: 'kytyps5', code: 'KYTYPS5', version: 0 },
+    zsnes: { id: 'zsnes', code: 'ZSNES', version: 0 },
   });
 
   const [state, setState] = useState({
@@ -363,6 +365,20 @@ export default function App() {
         name: 'ShadPS4',
         platforms: 'Playstation 4',
       },
+      kytyps5: {
+        id: 'kytyps5',
+        status: true,
+        installed: undefined,
+        name: 'KytyPS5',
+        platforms: 'PlayStation 5',
+      },
+      zsnes: {
+        id: 'zsnes',
+        status: false,
+        installed: undefined,
+        name: 'SUPER ZSNES',
+        platforms: 'Super Nintendo',
+      },
       supermodel: {
         id: 'supermodel',
         status: true,
@@ -442,6 +458,8 @@ export default function App() {
         status: true,
         name: 'ShadPS4',
       },
+      kytyps5: { id: 'kytyps5', status: true, name: 'KytyPS5' },
+      zsnes: { id: 'zsnes', status: false, name: 'SUPER ZSNES' },
       supermodel: { id: 'supermodel', status: true, name: 'Supermodel' },
       vita3k: { id: 'vita3k', status: true, name: 'Vita3K' },
       xenia: { id: 'xenia', status: true, name: 'Xenia' },
