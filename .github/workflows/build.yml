@@ -38,6 +38,10 @@ jobs:
         if: steps.cache-node_modules.outputs.cache-hit != 'true'
         run: npm ci
 
+      - name: Set Main Build
+        run: |
+          sed -i 's|"branch": *"[^"]*"|"branch": "main"|' ./src/data/branch.json
+
       - name: Install Wine
         run: |
           sudo dpkg --add-architecture i386

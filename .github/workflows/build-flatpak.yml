@@ -29,8 +29,8 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Set channel
-        if: inputs.channel != 'main'
-        run: sed -i "s|main|${{ inputs.channel }}|g" ./src/data/branch.json
+        run: |
+          sed -i 's|"branch": *"[^"]*"|"branch": "${{ inputs.channel }}"|' ./src/data/branch.json
 
       - name: Build bundle
         uses: flatpak/flatpak-github-actions/flatpak-builder@v6

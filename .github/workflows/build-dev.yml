@@ -38,7 +38,7 @@ jobs:
 
       - name: Set Early Build
         run: |
-          sed -i "s|main|dev|g" "./src/data/branch.json"
+          sed -i 's|"branch": *"[^"]*"|"branch": "dev"|' ./src/data/branch.json
           #sed -i "s|EmuDeck|EmuDeck-dev|g" "./release/app/package.json"
           #sed -i 's|"productName": "EmuDeck"|"productName": "EmuDeck-dev"|g' "./package.json"
 

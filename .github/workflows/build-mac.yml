@@ -34,8 +34,8 @@ jobs:
         run: npm ci
 
       - name: Set channel
-        if: inputs.channel != 'main'
-        run: sed -i '' "s|main|${{ inputs.channel }}|g" ./src/data/branch.json
+        run: |
+          sed -i '' 's|"branch": *"[^"]*"|"branch": "${{ inputs.channel }}"|' ./src/data/branch.json
 
       - name: Set release repo
         if: inputs.repo != 'emudeck-electron'
