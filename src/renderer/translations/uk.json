@@ -1,0 +1,1305 @@
+{
+  "translation": {
+    "Header": {
+      "channels": {
+        "main": "Публічний",
+        "beta": "Бета",
+        "early": "Дочасний",
+        "early-unstable": "Дочасний нестабільний"
+      },
+      "channel": {
+        "label": "Канал оновлень",
+        "confirmTitle": "Змінити канал оновлень?",
+        "confirmBody": "EmuDeck завантажить останню збірку каналу «{{to}}» (зараз у вас «{{from}}») і перезапуститься, щоб установити її.",
+        "confirmNote": "Після переходу на старіший канал може встановитися версія, старіша за вашу поточну.",
+        "updating": "Перехід на канал «{{channel}}»",
+        "checking": "Пошук останньої збірки...",
+        "downloading": "Завантаження {{version}}...",
+        "downloadingPercent": "Завантаження... {{percent}}%",
+        "installing": "Встановлення, EmuDeck за мить перезапуститься...",
+        "sameVersion": "Остання збірка цього каналу ({{version}}) збігається з вашою, встановлювати нічого.",
+        "devMode": "У режимі розробки оновлення вимкнено. Щоб змінювати канали, скористайтеся зібраною версією застосунку.",
+        "error": "Не вдалося змінити канал: {{error}}"
+      }
+    },
+    "general": {
+      "ok": "OK",
+      "help": "Довідка",
+      "success": "Успішно",
+      "error": "Помилка",
+      "launching": "Запуск",
+      "continue": "Продовжити",
+      "back": "Назад",
+      "next": "Далі",
+      "finish": "Завершити",
+      "skip": "Пропустити",
+      "pressContinue": "Коли закінчите, натисніть «Продовжити»",
+      "yes": "Так",
+      "no": "Ні",
+      "month": "міс.",
+      "join": "Приєднатися",
+      "login": "Увійти",
+      "copyGames": "Скопіювати ігри",
+      "install": "Встановити",
+      "uninstall": "Видалити",
+      "close": "Закрити",
+      "moreInfo": "Докладніше",
+      "sudo": "EmuDeck виявив, що у вас уже встановлено пароль sudo. Введіть його нижче.",
+      "loading": "Завантаження",
+      "save": "Зберегти",
+      "both": "Обидва",
+      "start": "Почати",
+      "cancel": "Скасувати",
+      "warning": "Увага",
+      "description": "Опис",
+      "features": "Можливості",
+      "on": "Увімк.",
+      "off": "Вимк.",
+      "download": "Завантажити",
+      "update": "Оновити",
+      "reinstall": "Перевстановити",
+      "pleaseWait": "Зачекайте...",
+      "sudoPassword": "Пароль sudo",
+      "sudoDetected": "Ми виявили, що у вас встановлено пароль sudo. Введіть його в наступному полі, щоб установити цей інструмент.",
+      "all": "Усі",
+      "recommended": "рекомендовано",
+      "successExcl": "Успішно!",
+      "failed": "Не вдалося",
+      "settingsSaved": "Налаштування збережено!",
+      "ooops": "Ой 😞"
+    },
+    "footer": {
+      "exit": "Вийти в ігровий режим"
+    },
+    "aside": {
+      "android": "Android",
+      "quickSettings": "Швидкі налаштування",
+      "manageEmulators": "Керування емуляторами",
+      "importGames": "Імпорт ігор і BIOS",
+      "quickReset": "Швидке скидання",
+      "customReset": "Розширене скидання",
+      "screenResolution": "Роздільна здатність екрана",
+      "portable": "SD-картка для кількох пристроїв",
+      "retroAchievements": "RetroAchievements",
+      "biosChecker": "Перевірка BIOS",
+      "cloudSaves": "Хмарні збереження",
+      "migrateInstalation": "Перенесення на інший диск",
+      "gyro": "Гіроскоп",
+      "earlyAccess": "Підтримати EmuDeck",
+      "logFiles": "Отримати логи",
+      "changelog": "Список змін",
+      "cloudServices": "Хмарні сервіси",
+      "uninstall": "Видалити",
+      "logsSuccess": "Ми створили ZIP-архів з усіма вашими логами",
+      "logsError": "Не вдалося зібрати логи. Візьміть їх вручну з теки emudeck у вашій домашній теці.",
+      "bootMode": "Ігровий режим",
+      "pegasusTheme": "Тема Pegasus",
+      "featured": "Рекомендоване",
+      "otherSettings": "Інші налаштування",
+      "exclusiveTools": "Ексклюзивні інструменти EmuDeck",
+      "thirdParty": "Сторонні інструменти",
+      "other": "Інше",
+      "autoMap": "AutoMap",
+      "importExport": "Імпорт / експорт",
+      "portableSD": {
+        "errorBody": "Не вдалося підготувати SD-картку, спробуйте ще раз.",
+        "successP1": "Тепер вашою SD-карткою можна користуватися на кількох пристроях!",
+        "successP2": "Щоб користуватися цією інсталяцією EmuDeck на іншому пристрої, вставте в нього SD-картку та перевстановіть на ньому EmuDeck.",
+        "successP3": "Не хвилюйтеся, на SD-картці нічого не видалиться",
+        "successP4": "Зважте, що записи Steam Rom Manager не переносяться, їх потрібно додати на новому пристрої вручну.",
+        "modalTitle": "SD-картка для кількох пристроїв",
+        "modalP1": "Якщо ви встановили EmuDeck до версії 2.7, ця функція дасть змогу користуватися однією SD-карткою на кількох пристроях з Linux / SteamOS, де встановлено EmuDeck (пристрої на Windows не підтримуються).",
+        "modalP2": "Натисніть кнопку «Почати», щоб розпочати процес. Усі ваші збереження буде перенесено на SD-картку, а емулятори налаштовано на нові шляхи.",
+        "modalP3": "Якщо ви користуєтеся Syncthing, шляхи доведеться оновити вручну."
+      },
+      "srm": {
+        "body": "Якщо Steam запущено, ми закриємо його, а потім відкриємо Steam Rom Manager. Це може тривати кілька секунд, зачекайте.",
+        "desktopControls": "Керування робочим столом тимчасово повернеться до сенсорного екрана, трекпада та L2/R2."
+      },
+      "reset": {
+        "warningBody": "Скидання перезапише всі ваші зміни та відновить стандартні налаштування EmuDeck"
+      },
+      "cards": {
+        "manual": {
+          "title": "Посібник"
+        },
+        "quickSettings": {
+          "description": "Налаштуйте рамки, шейдери, співвідношення сторін, автозбереження тощо"
+        },
+        "manageEmulators": {
+          "description": "Керуйте емуляторами та їхніми конфігураціями й оновлюйте їх"
+        },
+        "store": {
+          "description": "Завантажуйте безкоштовні некомерційні homebrew-ігри"
+        },
+        "library": {
+          "description": "Переглядайте та запускайте свої ігри"
+        },
+        "remix": {
+          "description": "HD-текстури, звук та переклади для ваших ігор"
+        },
+        "srm": {
+          "description": "Додавайте емулятори, інструменти та ROM-файли до бібліотеки Steam"
+        },
+        "importGames": {
+          "description": "Перенесіть ігри за допомогою USB-накопичувача"
+        },
+        "quickReset": {
+          "description": "Оновіть EmuDeck до останньої версії або скиньте його налаштування одним натисканням"
+        },
+        "customReset": {
+          "description": "Оновіть EmuDeck до останньої версії або скиньте його налаштування в розширеному режимі"
+        },
+        "portable": {
+          "description": "Користуйтеся однією SD-карткою з EmuDeck на кількох пристроях"
+        },
+        "screenResolution": {
+          "description": "Підвищте роздільну здатність емуляторів"
+        },
+        "retroAchievements": {
+          "description": "Налаштуйте RetroAchievements для DuckStation, PCSX2 та RetroArch"
+        },
+        "importExport": {
+          "description": "Імпортуйте або експортуйте свою інсталяцію"
+        },
+        "autoMap": {
+          "description": "Призначте кнопки контролерів"
+        },
+        "compressor": {
+          "title": "Компресор EmuDeck",
+          "description": "Стисніть ROM-файли, щоб заощадити місце"
+        },
+        "biosChecker": {
+          "description": "Перевірте свої файли BIOS за допомогою EmuDeck"
+        },
+        "bootMode": {
+          "description": "Запускайте одразу Steam, а не Windows"
+        },
+        "pegasusTheme": {
+          "description": "Виберіть тему Pegasus"
+        },
+        "cloudSaves": {
+          "description": "Синхронізуйте збереження ігор і збереження стану із хмарою або створюйте їхні резервні копії"
+        },
+        "migration": {
+          "description": "Перенесіть EmuDeck із внутрішньої пам’яті на SD-картку або навпаки"
+        },
+        "emuDecky": {
+          "description": "Плагін, щоб переглядати гарячі клавіші емуляторів і налаштовувати EmuDeck в ігровому режимі"
+        },
+        "onlineMultiplayer": {
+          "title": "Онлайн-мультиплеєр",
+          "description": "Грайте в емуляторах із друзями через інтернет"
+        },
+        "gyro": {
+          "description": "Увімкніть гіроскоп Steam Deck в емуляторах"
+        },
+        "deckyPerformance": {
+          "description": "Плагін Decky Loader для керування продуктивністю в ігровому режимі"
+        },
+        "earlyAccess": {
+          "description": "Підтримайте EmuDeck на Patreon і отримайте дочасний доступ до найновіших функцій"
+        },
+        "resetToken": {
+          "title": "Скинути токен",
+          "description": "Змінити токен"
+        },
+        "logFiles": {
+          "description": "Надішліть нам логи, якщо виникли проблеми"
+        },
+        "changelog": {
+          "description": "Дізнайтеся про останні зміни в EmuDeck"
+        },
+        "cloudServices": {
+          "description": "Керуйте хмарними сервісами, Xbox Cloud Gaming тощо!"
+        },
+        "uninstall": {
+          "description": "Видаліть EmuDeck із системи"
+        },
+        "ports": {
+          "description": "Нативні ПК-порти ретрокласики"
+        }
+      },
+      "buttons": {
+        "configure": "Налаштувати",
+        "update": "Оновити",
+        "getFreeGames": "Отримати безкоштовні ігри",
+        "browsePacks": "Переглянути набори",
+        "launch": "Запустити",
+        "addMoreGames": "Додати ще ігор",
+        "reinstall": "Перевстановити",
+        "donate": "Підтримати",
+        "changeToken": "Змінити токен",
+        "createZip": "Створити ZIP",
+        "read": "Читати"
+      }
+    },
+    "ImportExportPage": {
+      "title": "Імпорт / експорт EmuDeck на інший пристрій",
+      "description": "Тут можна перенести вашу інсталяцію EmuDeck на іншу систему, як-от Linux чи Windows.",
+      "export": "Експорт",
+      "exportDescription": "Експортує всі ваші ROM-файли, BIOS і збереження на інший пристрій. Налаштування емуляторів і записи Steam Rom Manager не експортуються.",
+      "import": "Імпорт",
+      "importDescription": "Імпортує всі ваші ROM-файли, BIOS і збереження з іншого пристрою. Налаштування емуляторів і записи Steam Rom Manager не імпортуються.",
+      "importButton": "Почати імпорт",
+      "exportButton": "Почати експорт",
+      "exportBackup": "Експортувати резервну копію",
+      "importBackup": "Імпортувати резервну копію",
+      "selectExport": "Виберіть, що потрібно експортувати:",
+      "selectImport": "Виберіть, що потрібно імпортувати:",
+      "pickDriveExport": "Де зберегти резервну копію?",
+      "pickDriveImport": "Де зберігається ваша резервна копія?"
+    },
+    "ManageEmulatorsPage": {
+      "title": "Керування емуляторами",
+      "description": "Тут можна оновити конфігурації або встановити нові емулятори. Помаранчева позначка означає, що для емулятора є оновлення конфігурації.",
+      "updateConfigs": {
+        "title": "Оновити всі конфігурації",
+        "description": "Оновіть усі конфігурації одразу. Нові конфігурації можуть містити виправлення помилок або покращення продуктивності. Змінені вами загальні налаштування емуляторів буде перезаписано. Налаштування окремих ігор збережуться",
+        "button": "Оновити"
+      },
+      "updateEmus": {
+        "title": "Оновити емулятори",
+        "description": "Оновлюйте емулятори просто з EmuDeck",
+        "button": "Оновити"
+      },
+      "modalResetTitle": "Скидання конфігурації емуляторів",
+      "modalResetDesc": "Зачекайте, ми скидаємо конфігурацію всіх емуляторів",
+      "modalResetingTitle": "Скидання конфігурації {{code}}",
+      "modalResetingDesc": "Зачекайте, ми скидаємо конфігурацію {{code}}",
+      "modalUpdatedTitle": "Конфігурацію {{name}} оновлено!",
+      "modalUpdatedDesc": "Конфігурацію {{name}} оновлено: додано наші останні покращення, оптимізації та виправлення помилок!",
+      "modalFailedTitle": "Не вдалося скинути конфігурацію {{name}}",
+      "modalFailedDesc": "Під час скидання конфігурації {{name}} сталася помилка",
+      "updateAvailable": "Є оновлення",
+      "toolsFrontends": "Керування інструментами та фронтендами"
+    },
+    "QuickSettingsPage": {
+      "title": "Налаштування",
+      "description": "Виберіть параметр, і він одразу застосується до системи. Розширене оновлення EmuDeck для цього не потрібне.",
+      "notifBezels": "Рамки оновлено!",
+      "notifSNESRatio": "Співвідношення сторін SNES оновлено!",
+      "notifCloudSync": "Стан CloudSync оновлено!",
+      "nofif3DAR": "Співвідношення сторін 3D-ігор оновлено!",
+      "nofifDolphinAR": "Співвідношення сторін Dolphin оновлено!",
+      "nofifCRTShader": "CRT-шейдер оновлено!",
+      "nofif3DCRTShader": "CRT-шейдер для 3D оновлено!",
+      "nofifLCDShader": "LCD-шейдер оновлено!",
+      "nofifAutosave": "Автозбереження оновлено!",
+      "nofifAutoMap": "AutoMap оновлено!",
+      "nofifController": "Розкладку контролера оновлено!",
+      "nofifBoot": "BootMode оновлено, перезавантажте пристрій!",
+      "autoSave": "Автозбереження",
+      "controllerLayout": "Розкладка контролера",
+      "cloudSync": "CloudSync",
+      "bezels": "Рамки",
+      "segaClassicAR": "Співвідношення сторін: Sega",
+      "nintendoClassicAR": "Співвідношення сторін: Nintendo",
+      "classics3dAR": "Співвідношення сторін: 3D-ігри",
+      "gamecubeAR": "Співвідношення сторін: GameCube",
+      "lcdHandhelds": "LCD для портативних консолей",
+      "crt2d": "CRT 2D",
+      "crt3d": "CRT 3D",
+      "notifSegaAR": "Співвідношення сторін Sega оновлено!"
+    },
+    "AndroidEmulatorSelectorPage": {
+      "title": "Емулятори та інструменти для Android",
+      "description": "Це емулятори, які EmuDeck установлює у вашу систему. Вибрані емулятори буде встановлено й оновлено до останньої версії. Невибрані емулятори не встановлюватимуться й не оновлюватимуться."
+    },
+    "AndroidEndPage": {
+      "title": "Підготовка вашого пристрою Android...",
+      "description": ""
+    },
+    "AndroidFinishPage": {
+      "title": "EmuDeck для Android встановлено!",
+      "description": "Якщо все пройшло добре, на пристрої Android має з’явитися ваш фронтенд.<br/>Якщо його немає, перевстановіть EmuDeck."
+    },
+    "AndroidFrontendSelectorPage": {
+      "title": "Фронтенди для Android",
+      "description": "Виберіть фронтенди — програми, з яких ви запускатимете ігри. Можна вибрати кілька."
+    },
+    "AndroidOwnAPKPage": {
+      "title": "Додайте власні APK",
+      "description": "Маєте інший емулятор або хочете встановити ES-DE?<br/>Покладіть усі APK у теку завантажень, і EmuDeck установить їх<br/><strong>Будь ласка, не використовуйте піратські APK</strong>"
+    },
+    "AndroidRABezelsPage": {
+      "title": "Налаштування рамок для ігор",
+      "description": "Скористайтеся готовими рамками EmuDeck, щоб приховати вертикальні чорні смуги у 8- та 16-бітних іграх."
+    },
+    "AndroidRomStoragePage": {
+      "title": "Виберіть сховище ROM-файлів для пристрою Android",
+      "description": "",
+      "warning": {
+        "title": "Переконайтеся, що:",
+        "line1": "- Пристрій Android під’єднано USB-кабелем, який підтримує передавання даних",
+        "line2": "- Увімкнено режим розробника та налагодження через USB",
+        "line3": "- Ви прийняли всі запити на пристрої",
+        "line4": "- На запит пристрою ви вибрали «Передавання файлів»",
+        "title2": "Як увімкнути режим розробника"
+      }
+    },
+    "AndroidSetupPage": {
+      "configs": {
+        "yuzu": "На пристрої натисніть Get Started і завершіть налаштування. Ваші ключі мають бути в {{storage}}/Emulation/bios/yuzu/keys.",
+        "ppsspp": "На пристрої створіть теку PSP у {{storage}}/Emulation/saves/. Коли закінчите, натисніть «Продовжити».",
+        "nethersx2": "На пристрої налаштуйте BIOS. Файли BIOS мають бути в {{storage}}/Emulation/bios/",
+        "ra1": "На пристрої відкрийте Load Core, Download Core і встановіть усі потрібні ядра.",
+        "ra2": "Кожне ядро призначене для окремих систем. Ось ядра для найпоширеніших із них:",
+        "ra3": "mgba (GameBoy Advance), genesis_plus_gx (Genesis, MasterSystem), snex9x (Super Nintendo), melonds (Nintendo DS), mame2003_plus (MAME), mesen (NES), gambatte (GameBoy), mupen64plus_next (Nintendo 64), swanstation (PlayStation 1)",
+        "ra4": "Потім відкрийте Settings, Directory. Для System/Bios укажіть {{storage}}/Emulation/bios, для Save Files — {{storage}}/Emulation/saves/RetroArch/saves, а для Save States — {{storage}}/Emulation/saves/RetroArch/states"
+      }
+    },
+    "AndroidWelcomePage": {
+      "description": "Ця збірка дочасного доступу дає змогу встановити кілька емуляторів і конфігурацій на пристрій Android",
+      "quickInstall": {
+        "title": "Встановлення на Android",
+        "button": "Встановити",
+        "description": "Майстер установить емулятори, скопіює вашу теку BIOS і проведе вас через налаштування пристрою Android"
+      },
+      "manageEmulators": {
+        "title": "Керування емуляторами",
+        "button": "Встановити",
+        "description": "Встановлюйте емулятори по одному"
+      },
+      "saveSync": {
+        "title": "SaveSync",
+        "button": "Встановити",
+        "description": "Синхронізуйте свої збереження"
+      }
+    },
+    "AspectRatio3DPage": {
+      "title": "Співвідношення сторін для класичних 3D-ігор",
+      "description": "Виберіть співвідношення сторін для Dreamcast і Nintendo 64."
+    },
+    "AspectRatioDolphinPage": {
+      "title": "Співвідношення сторін для ігор GameCube",
+      "description": "Виберіть співвідношення сторін для ігор GameCube. Його можна будь-коли змінити під час гри, натиснувши Start + D-Pad праворуч."
+    },
+    "AspectRatioSegaPage": {
+      "title": "Співвідношення сторін для класичних систем Sega",
+      "description": "Виберіть співвідношення сторін для класичних систем Sega."
+    },
+    "AspectRatioSNESPage": {
+      "title": "Співвідношення сторін для класичних систем Nintendo",
+      "description": "Виберіть співвідношення сторін для Super Nintendo та NES."
+    },
+    "AutoSavePage": {
+      "title": "Налаштування автозбереження",
+      "description": "Якщо ввімкнено, RetroArch зберігатиме стан гри під час виходу й автоматично завантажуватиме його під час наступного запуску."
+    },
+    "ChangeLogPage": {
+      "title": "Останні зміни",
+      "description": ""
+    },
+    "CHDToolPage": {
+      "title": "Інструмент стиснення EmuDeck",
+      "description": "Інструмент стиснення — це скрипт, який переглядає певні теки з ROM-файлами та зменшує розмір ігор щонайбільше на 70%, використовуючи формати CHD, RVZ, Trimmed 3DS, XISO та 7Zip.",
+      "cso": {
+        "title": "Формат CSO",
+        "description": "Для стиснення ROM-файлів PlayStation Portable. Під час стиснення вам запропонують вибрати формат: CSO або CHD."
+      },
+      "chd": {
+        "title": "Формат CHD",
+        "description": "Для стиснення ігор CD-i, Dreamcast, PSP, PSX, PS2, Sega/MegaCD, 3DO, Saturn, TurboGrafx/PCEngineCD, PC-FX, Amiga CD32, NeoGeoCD."
+      },
+      "rvz": {
+        "title": "Формат RVZ",
+        "description": "Для стиснення ігор GameCube та Wii."
+      },
+      "trimmed3ds": {
+        "title": "Формат Trimmed 3DS",
+        "description": "Для стиснення ігор 3DS."
+      },
+      "xiso": {
+        "title": "Формат XISO",
+        "description": "Для стиснення ігор Xbox."
+      },
+      "sevenzip": {
+        "title": "Формат 7Zip",
+        "description": "Переважно для стиснення ігор багатьох систем RetroArch."
+      },
+      "run": "Запустити інструмент стиснення"
+    },
+    "CheckBiosPage": {
+      "title": "Перевірка BIOS",
+      "checkAgain": "Перевірити ще раз",
+      "description": "Деякі ігри не працюватимуть належно без файлів BIOS. Покладіть їх у Emulation/bios і перевірте тут, чи маєте ви правильний BIOS для своєї системи."
+    },
+    "CheckUpdatePage": {
+      "title": "EmuDeck завантажується...",
+      "backend": "Збирання бекенду EmuDeck і самодіагностика у фоновому режимі...",
+      "macDeps": {
+        "title": "Встановлення Git і Python",
+        "description": "EmuDeck потребує Command Line Tools від Apple. Натисніть «Встановити» у вікні macOS і дочекайтеся завершення, EmuDeck продовжить автоматично."
+      },
+      "checking": {
+        "title": "Перевірка оновлень...",
+        "description": "Зачекайте, ми перевіряємо, чи є нова версія..."
+      },
+      "updating": {
+        "title": "Оновлення!",
+        "description": "EmuDeck перезапуститься, щойно оновлення завершиться. Ще трохи терпіння."
+      },
+      "found": {
+        "title": "Знайдено оновлення!",
+        "description": "Бажаєте оновити? <br /> <strong>Це оновлення не змінить ваші ігри чи налаштування</strong> <br /> Щоб застосувати всі нові конфігурації, відкрийте «Керування емуляторами».",
+        "changelog": "Переглянути список змін"
+      },
+      "error": {
+        "title": "Йой",
+        "description": "Схоже, не вдається завантажити бекенд EmuDeck. Перевірте з’єднання з мережею та перезапустіть EmuDeck"
+      },
+      "seeMoreDetails": "Докладніше",
+      "backendError": "Схоже, не вдається зібрати бекенд EmuDeck. Якщо цей екран не зникне приблизно за 5 секунд, перезапустіть EmuDeck",
+      "backendError2": "Не вдалося зібрати бекенд EmuDeck. Якщо цей екран не зникне приблизно за 5 секунд, перезапустіть EmuDeck.",
+      "offline": "Потрібне з’єднання з інтернетом."
+    },
+    "CloudSyncConfigPage": {
+      "title": "Хмарна синхронізація: виберіть сховище",
+      "title2": "Хмарне резервне копіювання: виберіть сховище",
+      "description": "",
+      "recommendedProviders": "Рекомендовані сховища",
+      "legacyProviders": "Застарілі сховища",
+      "setupSync": "Налаштувати хмарну синхронізацію",
+      "setupBackup": "Налаштувати резервне копіювання збережень",
+      "testSyncHealth": "Перевірити хмарну синхронізацію",
+      "testBackupHealth": "Перевірити хмарне резервне копіювання",
+      "manageFiles": "Керувати файлами",
+      "gdriveWarning": "Ми не радимо використовувати CloudSync з безкоштовним обліковим записом Google Drive: Google обмежує швидкість з’єднання, тож CloudSync працюватиме дуже-дуже повільно.",
+      "smbWarning": "Можливо, перед налаштуванням CloudSync доведеться створити теку emudeck у корені вашого сховища",
+      "uploading": "Вивантаження",
+      "downloading": "Завантаження",
+      "standBy": "Зачекайте...",
+      "uploadComplete": "Вивантаження завершено",
+      "uploadCompleteBody": "Усі ваші збереження ігор і стани вивантажено до хмарного сховища.",
+      "downloadComplete": "Завантаження завершено",
+      "downloadCompleteBody": "Усі ваші збереження ігор і стани завантажено з хмарного сховища.",
+      "installing": "Встановлення Cloud{{type}}",
+      "installingBody": "Зачекайте... Це може тривати певний час залежно від хмарного сховища та швидкості інтернету",
+      "configured": "Cloud{{type}} налаштовано",
+      "configuredBody": "Відтепер щоразу, коли ви запускаєте гру, її збереження та стани синхронізуватимуться з хмарою. Пам’ятайте: у хмарі зберігається останнє збереження з того пристрою, на якому ви грали востаннє",
+      "uploadOrDownload": "Вивантажити чи завантажити всі збереження зараз?",
+      "downloadAll": "Завантажити всі збереження",
+      "uploadAll": "Вивантажити всі збереження",
+      "installError": "Помилка встановлення Cloud{{type}}",
+      "installErrorBody": "Під час установлення Cloud{{type}} сталася помилка, спробуйте ще раз. Перевірте, чи правильні ваші облікові дані.",
+      "chromeWarning": "Переконайтеся, що у вас встановлено Google Chrome, Firefox не підійде. Після встановлення Cloud{{type}} Chrome можна видалити",
+      "uninstalled": "Хмарну синхронізацію видалено",
+      "chromeDep": "Потрібен Google Chrome",
+      "chromeDepBody": "Щоб установити Cloud{{type}}, зробіть Google Chrome або інший браузер на основі Chromium браузером за замовчуванням. Після встановлення можна повернути попередній браузер.",
+      "testingHealth": "Хмарна синхронізація: перевірка стану",
+      "health": {
+        "rclone": "Чи існує виконуваний файл Rclone?",
+        "serviceExists": "Чи існує служба?",
+        "serviceStarts": "Чи запускається служба?",
+        "testUpload": "Чи вдалося тестове вивантаження?",
+        "fileUploaded": "Чи вивантажено тестовий файл?",
+        "testDownload": "Чи вдалося тестове завантаження?",
+        "fileDownloaded": "Чи завантажено тестовий файл?"
+      }
+    },
+    "CloudSyncPage": {
+      "title": "Хмарні збереження",
+      "description": "Виберіть бажаний тип хмарних збережень."
+    },
+    "ConfirmationPage": {
+      "title": "Ось що зробить EmuDeck",
+      "description": "",
+      "installationPath": "Шлях встановлення:",
+      "userHomeFolder": "Домашня тека користувача",
+      "willInstall": "EmuDeck установить:",
+      "willConfigure": "EmuDeck налаштує:",
+      "customizations": "Ваші налаштування",
+      "aspectRatio": "Співвідношення сторін",
+      "segaClassic": "Класика Sega",
+      "nintendoClassic": "Класика Nintendo",
+      "classic3dGames": "Класичні 3D-ігри",
+      "gamecube": "GameCube",
+      "other": "Інше",
+      "autoSave": "Автозбереження",
+      "retroAchievements": "RetroAchievements",
+      "bezels": "Рамки",
+      "handheldsShader": "Шейдер для портативних консолей",
+      "classic2dShader": "Шейдер для 2D-класики",
+      "classic3dShader": "Шейдер для 3D-класики",
+      "resolutions": "Роздільна здатність",
+      "resGamecubeWii": "GameCube + Wii:",
+      "resPs1": "PlayStation 1:",
+      "resPs2": "PlayStation 2:",
+      "resPs3": "PlayStation 3:",
+      "resSwitch": "Switch:",
+      "resNds": "Nintendo DS:",
+      "resN3ds": "Nintendo 3DS:"
+    },
+    "ControllerLayoutPage": {
+      "title": "Розкладка контролера",
+      "description": "Налаштувати контролер так, щоб кнопки відповідали розташуванню на оригінальних контролерах (A призначено на B), чи залишити розкладку вашого контролера (A призначено на A)?"
+    },
+    "CopyGamesPage": {
+      "title": "",
+      "description": "",
+      "usb": {
+        "intro": "Щоб імпортувати ігри та BIOS, завантажте <a href='https://github.com/EmuDeck/quickstart/archive/refs/heads/main.zip' target='_blank'>https://github.com/EmuDeck/quickstart/archive/refs/heads/main.zip</a> на іншому комп’ютері, розпакуйте архів і скопіюйте теку EmuDeckBackup на USB-накопичувач.",
+        "ready": "Ваш USB-накопичувач готовий?",
+        "readyDesc": "Натисніть «Так», якщо у вас уже є резервна копія, створена в EmuDeck, або ви вже скористалися посібником EmuDeck QuickStart. Натисніть «Ні», щоб підготувати USB-накопичувач зараз.",
+        "twoWays": "Підготувати USB-накопичувач можна двома способами",
+        "noBackup": "У мене немає резервної копії",
+        "refresh": "Оновити",
+        "otherPC": "Підготувати на іншому комп’ютері",
+        "downloadZip": "Завантажити ZIP",
+        "generate": "Доручити підготовку EmuDeck",
+        "generateDesc": "Під’єднайте USB-накопичувач і виберіть його. EmuDeck завантажить теку EmuDeckBackup і скопіює її на накопичувач.",
+        "created": "USB-накопичувач створено",
+        "comeBack": "Прочитайте файл README.md на USB-накопичувачі: у ньому пояснено, куди копіювати ROM-файли та BIOS.",
+        "finishHint": "Скопіювавши всі ігри та BIOS на USB-накопичувач, поверніться сюди, щоб завершити встановлення.",
+        "readyImport": "Можна імпортувати ігри",
+        "select": "Виберіть USB-накопичувач",
+        "drive": "USB-накопичувач",
+        "step1": "Підготуйте USB-накопичувач",
+        "step1Note": "(ми нічого не видалятимемо)",
+        "creatingFolders": "Створення тек EmuDeck...",
+        "step2": "Крок 2: перенесіть ROM-файли та BIOS з USB-накопичувача",
+        "step2Note": "(Переконайтеся, що вже скопіювали їх на USB-накопичувач)",
+        "copying": "Копіювання ігор...",
+        "insertUsb": "Вставте USB-накопичувач"
+      },
+      "foldersCreated": "Теки створено",
+      "foldersCreatedBody": "Ми створили такі теки:",
+      "romsHelp": "Кожна система має власну підтеку. Щоб дізнатися, яка тека для якої системи, відкрийте {{path}}/roms/systems.txt",
+      "biosHelp": "Не створюйте додаткових тек чи підтек. Якщо система не має власної теки, просто скопіюйте файл BIOS у теку roms.",
+      "foldersError": "Не вдалося створити теки на USB-накопичувачі, спробуйте ще раз.",
+      "whereToCopy": "Куди копіювати ігри?",
+      "whereToCopyBody": "У теці <strong>\"roms\"</strong> ви знайдете багато тек, кожна з яких відповідає певній консолі. Наприклад, <strong>\"gc\"</strong> — це тека для ROM-файлів Nintendo GameCube. Файли BIOS кладіть просто в теку <strong>\"bios\"</strong>, якщо для них немає окремої теки.",
+      "whereToCopyReady": "Коли розмістите ROM-файли та BIOS, можна продовжувати",
+      "usbTitle": "Перенесіть ігри за допомогою USB-накопичувача",
+      "manualTitle": "Копіювання вручну",
+      "manualDescription": "Зібравши файли, натисніть нижче кнопку «Показати теку Emulation»",
+      "openEmulationFolder": "Показати теку Emulation",
+      "manualDone": "Повідомте, коли закінчите копіювати ігри та BIOS",
+      "waitingTitle": "Очікування копіювання вручну",
+      "waitingDescription": "Скопіювавши файли, натисніть кнопку «Далі»",
+      "backupTitle": "Імпорт даних EmuDeck з іншого пристрою",
+      "chooseTitle": "Додаймо ваші ігри в EmuDeck",
+      "chooseDescription": "Спершу зберіть свої ROM-файли та BIOS. Вони захищені авторським правом, тож EmuDeck не надає їх з юридичних причин. Радимо переносити ігри з іншого комп’ютера за допомогою USB-накопичувача.",
+      "modeManual": "Перенести вручну",
+      "modeManualDesc": "Ігри з USB-накопичувача доведеться перенести самостійно",
+      "modeAuto": "Перенести автоматично",
+      "modeAutoDesc": "EmuDeck автоматично перенесе ROM-файли з USB-накопичувача",
+      "modeBackup": "Імпортувати резервну копію",
+      "modeBackupDesc": "Виберіть, якщо EmuDeck уже встановлено на іншому пристрої",
+      "retryImport": "Імпортувати ще раз",
+      "biosTitle": "Перевірмо ваш BIOS",
+      "launchTitle": "Як запускати ігри?",
+      "srmInfo": "Steam ROM Manager, або SRM, — це інструмент, який додає ваші ігри та емулятори до бібліотеки Steam, щоб ви могли запускати їх в ігровому режимі",
+      "esdeInfo": "Ми додали EmulationStation DE (ES-DE) до вашої бібліотеки Steam. Завершіть встановлення, поверніться в ігровий режим і знайдіть ES-DE на вкладці сторонніх ігор",
+      "launchSRM": "Запустити Steam ROM Manager",
+      "skipForNow": "Поки що пропустити"
+    },
+    "DeviceSelectorPage": {
+      "title": "Виберіть свій пристрій",
+      "description": "EmuDeck підлаштовує встановлення під різне обладнання. Для кожного пристрою передбачено власну конфігурацію, емулятори та готові рамки."
+    },
+    "EarlyAccessPage": {
+      "priceFor": "Лише за {{price}}",
+      "title": "Допоможіть нам, підтримавши EmuDeck",
+      "description": "Підтримайте нас на Patreon і допоможіть нам рости та ставати кращими! Як учасник спільноти ви отримаєте індивідуальну підтримку та дочасний доступ до найновіших функцій, частина яких доступна лише підписникам",
+      "eaTier": {
+        "description": "Отримайте доступ до найновіших функцій і застосунків раніше за всіх, а також ексклюзивну підтримку та нові функції для SteamOS, Windows, macOS і Android.",
+        "list": "<li>- Дочасний доступ</li><li>- Особиста індивідуальна підтримка</li><li>- EmuDeck Cloud: безкоштовне сховище для синхронізації збережень між Mac, Windows, Linux та Android</li><li>- Закрита спільнота в Discord</li>",
+        "title": "Дочасний доступ"
+      },
+      "fanTier": {
+        "description": "Вам справді дуже-дуже подобається те, що я роблю, і я щиро дякую вам за це! Цей внесок допоможе EmuDeck купувати нові пристрої та створювати оптимізації для інших систем.",
+        "list": "<li>- Усе, що дає «Дочасний доступ», а також</li><li>- Право голосу: творімо майбутнє EmuDeck разом</li>",
+        "title": "Фанат EmuDeck"
+      },
+      "imgAlt": "Так тримати",
+      "exit": "Вийти"
+    },
+    "EmuDeckyPage": {
+      "title": "Налаштування EmuDecky",
+      "description": "",
+      "intro": "EmuDecky — це плагін, який показує всі елементи керування та гарячі клавіші EmuDeck просто під час гри й навіть дає змогу налаштовувати EmuDeck! Щоб скористатися ним, в ігровому режимі натисніть кнопку «...», потім значок вилки та виберіть EmuDecky.",
+      "install": "Встановити EmuDecky"
+    },
+    "EmulatorConfigResolutionPage": {
+      "title": "Роздільна здатність емуляторів",
+      "description": "",
+      "saved": "Для ваших емуляторів установлено нову роздільну здатність."
+    },
+    "EmulatorConfigurationPage": {
+      "title": "Конфігурації емуляторів та інструментів",
+      "description": "Під час цього встановлення EmuDeck оптимізує та налаштує емулятори. Конфігурації вибраних емуляторів буде скинуто до стандартних значень EmuDeck. Невибраних емуляторів EmuDeck не торкатиметься й збереже ваші конфігурації (не рекомендовано)."
+    },
+    "EmulatorResolutionPage": {
+      "title": "Роздільна здатність емуляторів",
+      "description": "Виберіть роздільну здатність для емуляторів. Пам’ятайте: що вона вища, то потужніший комп’ютер потрібен."
+    },
+    "EmulatorsDetailPage": {
+      "title": "",
+      "description": "",
+      "bios": "BIOS",
+      "emulatedSystems": "Емульовані системи",
+      "specialConfiguration": "Особливі налаштування",
+      "biosNeeded": "Потрібен BIOS",
+      "actions": "Дії",
+      "emulatorNotFound": "Емулятор не знайдено",
+      "updateConfiguration": "Оновити конфігурацію",
+      "resetConfiguration": "Скинути конфігурацію",
+      "reinstallUpdate": "Перевстановити / оновити",
+      "removeCache": "Очистити кеш",
+      "standaloneParsers": "Парсери окремих емуляторів",
+      "controls": "Керування",
+      "hotkeys": "Гарячі клавіші",
+      "hotkeysExpert": "Гарячі клавіші (експерт)",
+      "controlsGamecube": "Керування GameCube",
+      "hotkeysGamecube": "Гарячі клавіші GameCube",
+      "classicControlsWii": "Класичне керування Wii",
+      "controlsWii": "Керування Wii",
+      "nunchuckControls": "Керування Nunchuk",
+      "hotkeysWii": "Гарячі клавіші Wii",
+      "hotkeysGamecubeExpert": "Гарячі клавіші GameCube (експерт)",
+      "hotkeysWiiExpert": "Гарячі клавіші Wii (експерт)",
+      "resetCemuProton": "Скинути Cemu Proton",
+      "yuzuEA": {
+        "title": "Yuzu Early Access",
+        "enterToken": "Введіть свій токен Yuzu Early Access, щоб автоматично завантажувати й оновлювати Yuzu Early Access.",
+        "fromPatreon": "Його можна отримати на сторінці Yuzu в Patreon.",
+        "savedTo": "Введений у цьому вікні токен буде збережено в ~/emudeck/yuzu-ea-token.txt",
+        "tokenLabel": "Токен Yuzu EA",
+        "installing": "Зачекайте, встановлюється Yuzu Early Access",
+        "wrongToken": "Неправильний токен",
+        "wrongTokenBody": "Перевірте токен і спробуйте ще раз",
+        "failed": "Не вдалося встановити Yuzu Early Access",
+        "failedBody": "Під час установлення Yuzu Early Access сталася помилка, спробуйте ще раз.",
+        "success": "Yuzu Early Access готовий!",
+        "successBody": "Yuzu Early Access встановлено, можна грати як завжди. EmuDeck визначить, що у вас є Yuzu EA, і використовуватиме його. Більше нічого налаштовувати не потрібно."
+      },
+      "unknownError": "Невідома помилка!",
+      "unknownErrorBody": "Сталася помилка, спробуйте ще раз",
+      "installing": "Встановлення {{code}}",
+      "installingWait": "Зачекайте, ми встановлюємо {{code}}",
+      "installSuccess": "{{code}} готово!",
+      "installSuccessBody": "{{code}} встановлено. Тепер ви можете запускати ігри {{code}} через EmulationStation-DE або додати їх до бібліотеки Steam за допомогою Steam Rom Manager",
+      "installed": "{{code}} встановлено!",
+      "installFailed": "Не вдалося встановити {{code}}",
+      "installFailedBody": "Під час установлення {{code}} сталася помилка",
+      "parserUpdateNeeded": "Потрібно оновити парсер",
+      "parserUpdateBody": "Щоб користуватися цим новим окремим емулятором у Steam, відкрийте Steam Rom Manager і виберіть відповідний парсер.",
+      "uninstalling": "Видалення {{code}}",
+      "uninstallingWait": "Зачекайте, ми видаляємо {{code}}",
+      "uninstalled": "{{code}} видалено!",
+      "uninstalledBody": "{{code}} видалено. Вам потрібно видалити його записи зі Steam за допомогою Steam Rom Manager, а також вручну видалити збереження в Emulation/saves/{{code}}",
+      "uninstallFailed": "Не вдалося видалити {{code}}",
+      "uninstallFailedBody": "Під час видалення {{code}} сталася помилка",
+      "resetting": "Скидання конфігурації {{code}}",
+      "resettingWait": "Зачекайте, ми скидаємо конфігурацію {{code}}",
+      "configUpdated": "Конфігурацію {{name}} оновлено!",
+      "configUpdatedBody": "Конфігурацію {{name}} оновлено: додано наші останні покращення, оптимізації та виправлення помилок!",
+      "configResetFailed": "Не вдалося скинути конфігурацію {{name}}",
+      "configResetFailedBody": "Під час скидання конфігурації {{name}} сталася помилка",
+      "migrateTitle": "Перенесення {{code}} з Flatpak на AppImage",
+      "migrateBody1": "Час переходити! Якщо коротко, ваша версія RPCS3 не підтримується офіційно основними розробниками RPCS3. Під час перенесення буде завантажено RPCS3 у форматі AppImage, який часто оновлюється та працює швидше.",
+      "migrateBody2": "EmuDeck перенесе ваші збереження та конфігурації (так, і для окремих ігор теж), тож ви зможете одразу грати далі.",
+      "migrate": "Перенести",
+      "migrating": "Зачекайте, переноситься {{code}}",
+      "migratedBody": "{{code}} перенесено, гарної гри!",
+      "migrateFailedBody": "Під час перенесення {{code}} сталася помилка",
+      "optionalParsers": "Зачекайте, встановлюються додаткові парсери:",
+      "addingToSteam": "Додавання {{code}} до Steam",
+      "addingToSteamWait": "Зачекайте, ми додаємо {{code}} до Steam",
+      "addedToSteam": "{{code}} додано до Steam!",
+      "addedToSteamBody": "{{code}} додано до вашої бібліотеки Steam.",
+      "addedToSteamFrameBody": "{{code}} додано до вашої бібліотеки Steam. Щоб побачити зміни у Steam, перезавантажте SteamOS.",
+      "restartSteamOS": "Перезавантажити SteamOS",
+      "addToSteamFailedBody": "Під час додавання {{code}} до Steam сталася помилка"
+    },
+    "EmulatorSelectorPage": {
+      "title": "Емулятори та інструменти для {{device}}",
+      "standaloneRA": "RetroArch чи окремий емулятор?",
+      "xeniaTitle": "Емулятор Xenia: застереження",
+      "xeniaBody": "Xenia — експериментальний емулятор, не очікуйте, що працюватиме багато ігор.",
+      "shadps4Title": "Емулятор ShadPS4: застереження",
+      "shadps4Body": "ShadPS4 — експериментальний емулятор, не очікуйте, що працюватиме багато ігор.",
+      "classicGamesQuestion": "Ви вибрали два емулятори для одних і тих самих систем. Який із них використовувати для класичних ігор, як-от для Super Nintendo, NES, Nintendo 64, Dreamcast тощо?",
+      "whichEmulator": "Який емулятор використовувати",
+      "whichEmulatorGBA": "Який емулятор використовувати для GameBoy / GameBoy Advance.",
+      "hasPros": "має такі переваги:",
+      "hasPro": "має таку перевагу:",
+      "bothNote": "Якщо вибрати «Обидва», ми використовуватимемо Ares, коли він доступний, а для решти систем — ядра RetroArch",
+      "parserNote": "Ми додамо парсер лише для вибраного варіанта, щоб у бібліотеці не з’явилися дублікати.",
+      "pros": {
+        "retroAchievements": "RetroAchievements",
+        "bezelsShaders": "Рамки та шейдери",
+        "autoSaveStates": "Автоматичне збереження стану",
+        "alternativeRA": "Альтернатива для тих, кому не до вподоби RetroArch",
+        "gbaLink": "GBA Link для мультиплеєра, обміну покемонами тощо.",
+        "betterPerformance": "Краща продуктивність",
+        "betterPerformanceScaling": "Краща продуктивність і масштабування",
+        "betterCompatibility": "Краща сумісність",
+        "threeCores": "3 різні ядра: 2003 plus, 2010 та поточне",
+        "betterKeymapping": "Краще призначення кнопок і підтримка контролерів",
+        "native": "Не емуляція, а нативний запуск",
+        "lessResources": "Споживає менше ресурсів",
+        "hasBetterCompatibility": "Має кращу сумісність",
+        "flexibleConfig": "Гнучкіші налаштування"
+      }
+    },
+    "EndPage": {
+      "title": "Завершуємо встановлення...",
+      "titleFinish": "Встановлення завершено!",
+      "titleAlly": "Налаштування контролера Asus ROG Ally",
+      "titleWin32": "Налаштування контролера",
+      "postInstallStatus": "Стан після встановлення",
+      "postInstallDescription": "Перевірте, чи всі емулятори встановлено. Якщо емулятор або інструмент не встановився, виконайте <strong>розширене скидання</strong> або встановіть емулятор на сторінці <strong>«Керування емуляторами»</strong>.",
+      "readBefore": "⚠️ Прочитайте, перш ніж продовжити ⚠️",
+      "readBeforeDescription": "EmuDeck розраховано на роботу зі <strong>Steam Input</strong>. Ігри потрібно запускати через Steam, попередньо додавши їх у Steam Rom Manager. Те саме стосується емуляторів, EmulationStation і Pegasus. Інакше <strong>керування та гарячі клавіші не працюватимуть</strong>.<br />Застосунки на кшталт DeckTools чи Handheld Companion теж інколи можуть порушувати керування.<br />Стежте, щоб ваша консоль завжди була в режимі GamePad, а не Desktop чи Auto.<br /><strong>Якщо ви хочете користуватися іншими фронтендами, як-от Playnite, увімкніть Steam Input для робочого столу, як показано на відео, і завжди тримайте Steam запущеним у фоновому режимі.</strong>",
+      "readBeforeDescriptionFrame": "Steam Frame дещо відрізняється від звичайних пристроїв на SteamOS.<ul><li>- Емулятори та фронтенди, як-от ES-DE, не бачать контролерів Frame, якщо запускати їх з режиму робочого столу або кнопкою [+] на панелі SteamOS.</li><li>- Через це (і щоб не захаращувати меню [+]) ми не додаємо ярлики емуляторів під час їх установлення.</li><li>- Щоб змінити налаштування емулятора, додайте його до Steam кнопкою <strong>«Додати до Steam»</strong> на сторінці емулятора в розділі «Керування емуляторами» або додайте всі разом через Steam Rom Manager.</li><li>- Щоразу, коли ви додаєте до бібліотеки Steam нову гру, емулятор чи фронтенд, Steam потрібно перезапустити вручну.</li></ul>",
+      "installing": "Встановлення EmuDeck...",
+      "installFinished": "Встановлення завершено",
+      "openLog": "Відкрити докладний лог"
+    },
+    "ErrorPage": {
+      "title": "Немає з’єднання 😢",
+      "noConnection": "Ой, схоже, у вас немає з’єднання з інтернетом",
+      "needConnection": "Щоб установити EmuDeck, потрібне з’єднання з інтернетом"
+    },
+    "ESDEThemePage": {
+      "title": "Стандартна тема EmulationStation-DE",
+      "description": "Виберіть стандартну тему."
+    },
+    "FinishPage": {
+      "backToGameMode": "Повернутися в ігровий режим",
+      "backToGameModeBody": "Пристрій вийде з режиму робочого столу та повернеться в ігровий режим. Перш ніж продовжити, збережіть свою роботу.",
+      "restartSteam": "Перезапустити Steam",
+      "restartSteamBody": "Steam потрібно перезапустити, щоб додані ігри та EmulationStation-DE з’явилися у вашій бібліотеці.",
+      "title": "Що залишилося?",
+      "line1": "Тепер, коли файли лежать там, де треба, а фронтенд вибрано, ви, мабуть, думаєте: що ж іще залишилося?",
+      "line2": "Можете просто повернутися в ігровий режим і поринути в ретроігри!",
+      "line3": "Втім, EmuDeck має ще багато корисних функцій. Наприклад, «Інструмент стиснення» стисне ROM-файли, щоб заощадити місце, а «Хмарні сервіси» додадуть улюблені стримінгові сервіси до вашого фронтенду.",
+      "line4": "У застосунку є ще багато цікавого, але початкове налаштування вже завершено. ",
+      "line5": "Розробники EmuDeck щиро сподіваються, що вам сподобається"
+    },
+    "FrontendSelectorPage": {
+      "title": "Фронтенди для {{device}}",
+      "description": "Виберіть фронтенди — програми, з яких ви запускатимете ігри. Можна вибрати кілька.",
+      "integrationTitle": "Виберіть рівень інтеграції",
+      "integrationDescription": "EmuDeck може інтегруватися у вашу систему на різних рівнях",
+      "low": "Низький",
+      "medium": "Середній",
+      "highest": "Найвищий",
+      "esde": {
+        "description": "EmulationStation буде додано до Steam як сторонню гру, тож ви зможете запускати всі ігри з одного застосунку",
+        "feature1": "Багато тем",
+        "feature2": "Не захаращує бібліотеку",
+        "feature3": "Обкладинки потрібно завантажувати вручну",
+        "feature4": "Ігри не інтегровано зі Steam"
+      },
+      "srm": {
+        "description": "Буде встановлено Steam Rom Manager, щоб ви могли додавати свої ігри до Steam так, ніби це ігри Steam",
+        "feature1": "Ігри тісно інтегровано з бібліотекою Steam",
+        "feature2": "Може захарастити бібліотеку, якщо ігор багато",
+        "feature3": "Щоб додавати ігри, потрібен режим робочого столу"
+      },
+      "library": {
+        "description": "Переглядайте та запускайте всі ігри із застосунку EmuDeck, без додаткових фронтендів і ярликів Steam",
+        "feature1": "Обкладинки завантажуються автоматично",
+        "feature2": "Не захаращує бібліотеку",
+        "feature3": "Ігри не інтегровано зі Steam"
+      }
+    },
+    "GameModePage": {
+      "title": "BootMode",
+      "description": "Виберіть, як має запускатися ваш пристрій.",
+      "modalGameEnabledTitle": "Ігровий режим увімкнено",
+      "modalGameEnabledDesc": "Перезавантажте пристрій, щоб перейти в ігровий режим. Щоб повернутися на робочий стіл, вийдіть із режиму Big Picture або зі Steam. Якщо побачите чорний екран, натисніть Ctrl+Shift+Esc, виберіть «Запустити нове завдання» і введіть explorer.exe",
+      "modalDesktopEnabledTitle": "Режим робочого столу ввімкнено",
+      "modalDesktopEnabledDesc": "Після наступного перезавантаження пристрій одразу перейде в режим робочого столу"
+    },
+    "GyroDSUPage": {
+      "title": "Налаштування SteamDeckGyroDSU",
+      "description": "SteamDeckGyroDSU — це плагін, який дає змогу використовувати гіроскоп Steam Deck в іграх Cemu (Wii U), Citra (3DS), Dolphin (GameCube та Wii), Ryujinx (Nintendo Switch) і Yuzu (Nintendo Switch)."
+    },
+    "HotkeysPage": {
+      "title": "Гарячі клавіші емуляторів",
+      "description": "Більшість емуляторів мають спільні гарячі клавіші, щоб ними було легше користуватися."
+    },
+    "MigrationPage": {
+      "title": "Перенесення на інший диск",
+      "description": "Ця утиліта перенесе EmuDeck разом із ROM-файлами у вибране місце й оновить шляхи у вашій бібліотеці Steam."
+    },
+    "ParserSelectorPage": {
+      "title": "Парсери для Steam Rom Manager",
+      "updating": "Оновлення парсерів!",
+      "updatingWait": "Зачекайте кілька секунд...",
+      "allConfigured": "Усі парсери налаштовано.",
+      "configureError": "Під час налаштування парсерів сталася помилка",
+      "description": "Виберіть, який емулятор Steam Rom Manager має використовувати для кожної системи."
+    },
+    "PatroenLoginPage": {
+      "title": "Вхід через Patreon",
+      "description": "Увійдіть через Patreon, щоб отримати доступ до цієї версії з дочасним доступом.",
+      "login": "Увійти через Patreon ",
+      "change": "Змінити обліковий запис Patreon",
+      "check": "Перевірити токен",
+      "checking": "Перевірка токена...",
+      "license": "Увійти за ліцензією",
+      "featureTitle": "Функція дочасного доступу",
+      "featureDescription": "Щоб користуватися цією функцією, поки вона тестується в гілці дочасного доступу, увійдіть через Patreon.",
+      "checkFeatures": "Переглянути функції дочасного доступу",
+      "joinPatreon": "Приєднатися до EmuDeck на Patreon",
+      "token": "Токен"
+    },
+    "PegasusThemeChoicePage": {
+      "title": "Стандартна тема Pegasus",
+      "description": "Виберіть стандартну тему.",
+      "modalInstallingTitle": "Встановлення теми",
+      "modalInstallingDesc": "Зачекайте...",
+      "modalInstalledTitle": "Тему встановлено",
+      "modalInstalledDesc": "Під час наступного запуску Pegasus ця тема буде стандартною."
+    },
+    "PegasusThemePage": {
+      "title": "Стандартна тема Pegasus",
+      "description": "Виберіть стандартну тему."
+    },
+    "PowerControlsPage": {
+      "title": "Налаштування PowerControls",
+      "description": "PowerControls — це плагін, який дає змогу налаштувати CPU та GPU для найвищої продуктивності у вимогливих емуляторах, а також керувати TDP на сумісних пристроях. Разом із PowerControls буде встановлено Decky Loader, менеджер плагінів"
+    },
+    "PowerToolsPage": {
+      "title": "Налаштування PowerTools",
+      "description": "PowerControls — це плагін, який дає змогу налаштувати CPU та GPU для найвищої продуктивності у вимогливих емуляторах, а також керувати TDP на сумісних пристроях. Разом із PowerControls буде встановлено Decky Loader, менеджер плагінів."
+    },
+    "RAAchievementsConfigPage": {
+      "title": "Налаштування RetroAchievements",
+      "description": "RetroAchievements.org — це проєкт спільноти, яка разом створює досягнення для класичних ігор в емуляторах. Введіть дані облікового запису, щоб налаштувати RetroAchievements для DuckStation, PCSX2 / ARMSX2, PPSSPP та RetroArch."
+    },
+    "RAAchievementsPage": {
+      "title": "Налаштування RetroAchievements",
+      "description": "RetroAchievements.org — це проєкт спільноти, яка разом створює досягнення для класичних ігор в емуляторах. Введіть дані облікового запису, щоб налаштувати RetroAchievements для DuckStation, PCSX2 / ARMSX2, PPSSPP та RetroArch."
+    },
+    "RABezelsPage": {
+      "title": "Налаштування рамок для ігор",
+      "description": "Скористайтеся готовими рамками EmuDeck, щоб приховати вертикальні чорні смуги у 8- та 16-бітних іграх."
+    },
+    "AutoMapPage": {
+      "title": "Налаштування AutoMap",
+      "description": "Увімкніть AutoMap, щоб EmuDeck налаштував керування в емуляторах, які не розпізнають контролери автоматично. Також увімкнеться автоматичне налаштування контролерів для щонайбільше 4 гравців і підтримка інших контролерів, як-от Steam Controller, 8BitDo, Xbox, DualSense, інших портативних консолей на SteamOS тощо."
+    },
+    "RomStoragePage": {
+      "title": "Виберіть теку для ROM-файлів",
+      "description": "Тека з ROM-файлами буде всередині теки Emulation у вибраному вами місці.",
+      "modalErrorDetecting": "Не вдалося розпізнати ваше сховище...",
+      "modalErrorWritable": "Вибрана тека недоступна для запису, виберіть іншу...",
+      "modalError": "Сталася помилка, перезапустіть EmuDeck...",
+      "customDrive": "Інший диск",
+      "customDirectory": "Інша тека",
+      "collectingDrives": "Отримання назв дисків",
+      "collectingDrivesBody": "Це триватиме кілька секунд. Зачекайте..."
+    },
+    "Shaders2DPage": {
+      "title": "CRT-шейдер для класичних 2D-ігор",
+      "description": "CRT-шейдер надає класичним системам ретровигляду старого кінескопного телевізора."
+    },
+    "Shaders3DPage": {
+      "title": "CRT-шейдер для класичних 3D-ігор",
+      "description": "CRT-шейдер надає класичним системам ретровигляду старого кінескопного телевізора."
+    },
+    "ShadersHandheldsPage": {
+      "title": "LCD-шейдер для портативних консолей",
+      "description": "LCD-шейдер імітує старі матричні LCD-екрани портативних консолей."
+    },
+    "StoreFrontPage": {
+      "title": "Крамниця EmuDeck",
+      "tabsAria": "Демонстраційні вкладки"
+    },
+    "RemixPage": {
+      "title": "EmuDeck Remix"
+    },
+    "LibraryPage": {
+      "title": "Бібліотека",
+      "description": "Переглядайте та запускайте свої ігри",
+      "platforms": "Платформи"
+    },
+    "StorePage": {
+      "free": "Безкоштовно",
+      "all": "Усі",
+      "paid": "Платно",
+      "allTags": "Усі теги",
+      "login": "Увійти",
+      "logout": "Вийти",
+      "purchases": "Мої покупки",
+      "noPurchases": "Ви ще не купили жодної гри.",
+      "top": "Найкращі ігри",
+      "topFree": "Найкращі безкоштовні",
+      "topPaid": "Найкращі платні",
+      "topDevelopers": "Найкращі розробники",
+      "downloads_one": "{{count}} завантаження",
+      "downloads_few": "{{count}} завантаження",
+      "downloads_many": "{{count}} завантажень",
+      "downloads_other": "{{count}} завантаження",
+      "games_one": "{{count}} гра",
+      "games_few": "{{count}} гри",
+      "games_many": "{{count}} ігор",
+      "games_other": "{{count}} гри",
+      "noTop": "Тут поки що порожньо.",
+      "loginEmail": "Введіть електронну адресу свого облікового запису store.emudeck.com, і ми надішлемо вам код для входу.",
+      "email": "Електронна пошта",
+      "sendCode": "Надіслати код",
+      "codeSent": "Якщо для {{email}} є обліковий запис у крамниці EmuDeck, ви отримаєте 6-значний код. Він діє 10 хвилин.",
+      "code": "Код",
+      "verify": "Увійти",
+      "loginError": "Не вдалося надіслати код. Спробуйте ще раз.",
+      "invalidCode": "Код неправильний або застарів.",
+      "developer": "Розробник",
+      "buy": "Купити у крамниці EmuDeck",
+      "installing": "Встановлення...",
+      "installed": "Встановлено! Гра з’явиться у вашій бібліотеці.",
+      "installError": "Не вдалося встановити гру.",
+      "uninstalling": "Видалення...",
+      "uninstalled": "Видалено.",
+      "uninstallError": "Не вдалося видалити гру.",
+      "by": "від {{name}}",
+      "noDescription": "Опису немає.",
+      "missingRomTitle": "ROM-файл не знайдено",
+      "missingRom": "Щоб установити цей набір, потрібен ROM-файл {{name}} у теці Emulation/roms/{{platform}}. Додайте його та спробуйте ще раз.",
+      "instructions": "Інструкції",
+      "comments": "Коментарі",
+      "noComments": "Коментарів ще немає.",
+      "rated": "Дякуємо за оцінку!",
+      "ratingError": "Не вдалося зберегти вашу оцінку.",
+      "writeComment": "Напишіть коментар...",
+      "sendComment": "Надіслати",
+      "commentSending": "Надсилання...",
+      "commentSent": "Коментар надіслано. Його опублікують після перевірки.",
+      "commentAlready": "Ви вже коментували цю гру.",
+      "commentError": "Не вдалося надіслати коментар.",
+      "loginToComment": "Увійдіть, щоб коментувати й оцінювати.",
+      "buyToComment": "Купіть гру, щоб коментувати й оцінювати її.",
+      "installToComment": "Встановіть гру, щоб коментувати й оцінювати її.",
+      "reinstallToComment": "Щоб коментувати й оцінювати гру, видаліть її, увійдіть в обліковий запис і встановіть знову."
+    },
+    "UninstallPage": {
+      "title": "Видалення EmuDeck",
+      "description": "Користуйтеся засобом видалення, лише якщо справді хочете прибрати EmuDeck зі своєї системи. Якщо виникли проблеми, виконайте розширене скидання, спробуйте розібратися з конкретним інструментом чи емулятором або зверніться по допомогу в Discord чи Reddit EmuDeck.",
+      "discord": "Наш Discord",
+      "reddit": "Наш Reddit",
+      "confirm": "Я знаю, що роблю, і хочу видалити EmuDeck."
+    },
+    "UpdateEmusPage": {
+      "title": "Оновлення емуляторів та інструментів",
+      "description": "Емулятори та інструменти встановлюються різними способами. Деякі EmuDeck установлює як Flatpak із крамниці Discover. Інші завантажує безпосередньо із сайтів розробників у вигляді AppImage або виконуваних файлів. Ще кілька — це програми для Windows, які запускаються через Proton."
+    },
+    "WelcomePage": {
+      "title": "Вітаємо в EmuDeck для {{systemName}}",
+      "description": "Виберіть, як налаштувати пристрій",
+      "errorModal": {
+        "title": "Не вдалося визначити операційну систему",
+        "description": "<p>Натисніть кнопку «Закрити», щоб спробувати ще раз</p><p>Якщо проблема не зникне, зв’яжіться з нами в Discord: https://discord.com/invite/b9F7GpXtFP</p>"
+      },
+      "easy": "Цей режим автоматично встановлює EmuDeck і налаштовує пристрій за нашими рекомендаціями, щоб ви могли одразу грати. Радимо, якщо ви лише знайомитеся з емуляцією.",
+      "ondemand": "Цей режим не встановлює емуляторів, а лише створює теки для ROM-файлів. Кожен емулятор установиться згодом, коли ви запустите гру, якій він потрібен.",
+      "custom": "Цей режим дає змогу налаштувати встановлення EmuDeck під себе: співвідношення сторін, рамки, фільтри, RetroAchievements, емулятори, фронтенди тощо. Радимо досвідченим користувачам.",
+      "android": "Встановіть EmuDeck (бета) на пристрій Android.",
+      "easyTitle": "Простий режим",
+      "customTitle": "Розширений режим",
+      "ondemandTitle": "Режим «На вимогу»",
+      "news": "Новини EmuDeck",
+      "gamesOfTheMonth": "Ігри місяця від"
+    },
+    "CheckBios": {
+      "detected": "- Знайдено",
+      "missing": " - Немає",
+      "sarching": "...пошук...",
+      "tip1": "Порада 1: не всі системи потребують додаткових файлів BIOS. Тут наведено найпоширеніші системи.",
+      "tip2": "Порада 2: переконайтеся, що маєте BIOS для регіону своїх ROM-файлів. Вони можуть бути зі США, Японії, Європи тощо.",
+      "tip3": "Порада 3: регістр літер має значення. Навіть якщо BIOS знайдено, для PlayStation 1 і PlayStation 2 назви файлів мають бути малими літерами.",
+      "tip4": "Порада 4: файли BIOS мають лежати в Emulation/bios. Не створюйте для них підтек. Для Nintendo Switch використовуйте створені нами теки.",
+      "tip5": "Порада 5: якщо вашої системи тут немає, перегляньте це посилання.",
+      "cheat": "Шпаргалка",
+      "tip6": " За цим посиланням є зручна довідка про те, як мають називатися файли BIOS.",
+      "ps1": "BIOS PlayStation 1",
+      "ps2": "BIOS PlayStation 2",
+      "ps3": "Прошивка PlayStation 3",
+      "helpDefault": "Скопіюйте BIOS в Emulation/bios. <strong>Не використовуйте підтеки.</strong>",
+      "helpEden": "Скопіюйте прошивку в Emulation/bios/eden/firmware, а ключі — в Emulation/bios/eden/keys.",
+      "helpRyujinx": "Скопіюйте ключі в Emulation/bios/ryujinx/keys. Прошивку потрібно встановити в самому Ryujinx (Actions > Install Firmware).",
+      "helpPs3": "Завантажте найновішу прошивку PS3 із сайту Sony кнопкою нижче, а потім установіть її в RPCS3 (File > Install Firmware).",
+      "downloadFirmware": "Завантажити прошивку",
+      "openEmu": "Відкрити {{name}}",
+      "openBiosFolder": "Відкрити теку BIOS",
+      "validFiles": "Підтримувані файли BIOS:",
+      "yuzu": "Прошивка Yuzu",
+      "eden": "Прошивка Eden",
+      "ryujinx": "Прошивка Ryujinx",
+      "citron": "Прошивка Citron",
+      "segacd": "BIOS Sega CD",
+      "saturn": "BIOS Saturn",
+      "nds": "BIOS Nintendo DS",
+      "dreamcast": "BIOS Dreamcast"
+    },
+    "CloudSync": {
+      "sync": "Синхронізація",
+      "backup": "Резервне копіювання",
+      "syncDesc": "Синхронізація між інсталяціями EmuDeck — <strong> лише для підписників Patreon</strong>",
+      "backupDesc": "Зберігайте резервні копії збережень у хмарі"
+    },
+    "ControllerLayout": {
+      "option1": "За розташуванням",
+      "option2": "За розкладкою контролера"
+    },
+    "GameMode": {
+      "steam": {
+        "title": "SteamUI",
+        "description": "Завантажуйтеся одразу в SteamUI, як на Steam Deck."
+      },
+      "windows": {
+        "title": "Робочий стіл Windows",
+        "description": "Завантажуйтеся на робочий стіл Windows, як на звичайному ПК"
+      }
+    },
+    "ManageEmulators": {
+      "description": ""
+    },
+    "Migration": {
+      "current": "Поточне розташування:",
+      "errorDetected": "Не знайдено",
+      "custom": "Інша тека",
+      "destination": "Виберіть нове місце:",
+      "sdCard": "SD-картка",
+      "internalStorage": "Внутрішня пам’ять",
+      "start": "Почати перенесення",
+      "migrating": "Перенесення...",
+      "errorDetectingSD": "Не вдалося розпізнати SD-картку"
+    },
+    "RAAchievements": {
+      "modalWrongPassTitle": "Неправильне ім’я користувача або пароль",
+      "modalWrongPassDesc": "Якщо пароль містить спеціальні символи, як-от _ чи ', змініть його на retroachievements.org",
+      "modalSuccessTitle": "Неправильне ім’я користувача або пароль",
+      "modalSuccessDesc": "Якщо пароль містить спеціальні символи, як-от _ чи ', змініть його на retroachievements.org",
+      "modalErrorTitle": "Помилка!",
+      "modalErrorDesc": "Ім’я користувача та пароль правильні, але EmuDeck не вдалося зберегти конфігурацію.",
+      "register": "Якщо у вас немає облікового запису, зареєструйтеся:",
+      "success": "Ви успішно під’єдналися до RetroAchievements!",
+      "reset": "Скинути вхід",
+      "username": "Ім’я користувача",
+      "password": "Пароль",
+      "hardcoreMode": "Режим Hardcore"
+    },
+    "StoreFront": {
+      "alertInstalled": "Гру встановлено.\nПоверніться в EmulationStation, щоб зіграти",
+      "alertError": "Під час установлення гри сталася помилка",
+      "alertUninstall": "Гру видалено",
+      "featured": "Рекомендовані homebrew-ігри"
+    },
+    "UpdateEmus": {
+      "title": "Виберіть, яку групу оновити:",
+      "btn1": "Оновити Flatpak",
+      "btn2": "Оновити AppImage, виконувані файли та програми Windows"
+    },
+    "importExport": {
+      "items": {
+        "roms": "ROM-файли",
+        "bios": "BIOS",
+        "saves": "Збереження",
+        "storage": "Сховище",
+        "esdeArtwork": "Медіафайли ES-DE"
+      },
+      "importing": "Імпорт: {{item}}",
+      "exporting": "Експорт: {{item}}",
+      "calculatingSize": "Обчислення розміру: {{item}}",
+      "noSpace": "У {{destination}} замало місця. Не вдалося скопіювати: {{item}}. Операцію скасовано.",
+      "failed": "Не вдалося скопіювати: {{item}} (код {{code}})",
+      "invalidOrigin": "Неправильне джерело: {{path}}",
+      "invalidDestination": "Неправильне місце призначення: {{path}}",
+      "nothingSelectedImport": "Нічого не вибрано для імпорту",
+      "nothingSelectedExport": "Нічого не вибрано для експорту",
+      "importFinished": "Імпорт завершено",
+      "exportFinished": "Експорт завершено",
+      "importFinishedWithErrors": "Імпорт завершено. Не вдалося скопіювати: {{items}}",
+      "exportFinishedWithErrors": "Експорт завершено. Не вдалося скопіювати: {{items}}",
+      "preparingImport": "Підготовка до імпорту…",
+      "preparingExport": "Підготовка до експорту…",
+      "unexpectedError": "Неочікувана помилка: {{error}}",
+      "eta": "Залишилося {{eta}}"
+    },
+    "SelectorMenu": {
+      "appliedTo": "Системи, до яких застосуються налаштування:"
+    },
+    "credits": {
+      "originalIdeaBy": "Автор ідеї:",
+      "assetsBy": "Графіка:"
+    },
+    "languages": {
+      "en": "Англійська",
+      "es": "Іспанська",
+      "fr": "Французька",
+      "it": "Італійська",
+      "de": "Німецька",
+      "uk": "Українська"
+    },
+    "systems": {
+      "switch": "Switch",
+      "gamecubeWii": "GameCube і Wii",
+      "wiiu": "Nintendo Wii U",
+      "ps1": "PlayStation 1",
+      "ps2": "PlayStation 2",
+      "ps3": "PlayStation 3",
+      "psp": "PSP",
+      "psvita": "PS Vita",
+      "xbox": "Xbox",
+      "dreamcast": "Dreamcast",
+      "nds": "Nintendo DS",
+      "n3ds": "Nintendo 3DS"
+    },
+    "DeckyRomLauncherPage": {
+      "intro": "Retro Library — це плагін, який додає другу бібліотеку Steam лише для ваших ROM-файлів, щоб вони не змішувалися з іграми Steam.",
+      "autoDetect": "Усі ігри та обкладинки визначаються автоматично.",
+      "install": "Встановити Retro Library",
+      "title": "Налаштування Retro Library"
+    },
+    "RemotePlayWhateverPage": {
+      "intro": "Грайте з друзями як локально, так і через інтернет. Докладніше про цей інструмент —",
+      "here": "тут",
+      "step1": "Спершу натисніть кнопку встановлення RemotePlayWhatever. Інструмент установиться, і відкриється Steam Rom Manager, щоб додати його ярлик до Steam",
+      "step2": "В ігровому режимі відкрийте колекцію емуляторів і запустіть RemotePlayWhatever, запросіть друга зі Steam, поверніться до бібліотеки кнопкою STEAM, відкрийте гру через EmulationStation — і грайте!",
+      "beta": "Цей застосунок ще в бета-версії, тож інколи працює не ідеально: можливі збої та проблеми зі звуком. Запуск ігор поза EmulationStation наразі не підтримується.",
+      "install": "Встановити RemotePlayWhatever",
+      "title": "Мультиплеєр з RemotePlayWhatever (бета)"
+    },
+    "VideoGuidePage": {
+      "intro": "Дізнайтеся, як налаштувати EmuDeck, із чудового посібника Расса з RetroGameCorps.",
+      "sections": "Розділи",
+      "introduction": "Вступ",
+      "writtenGuide": "Письмовий посібник і рекомендовані інструменти",
+      "installing": "Встановлення EmuDeck",
+      "configuringGames": "Налаштування ігор і файлів BIOS",
+      "configuringSRM": "Налаштування Steam ROM Manager",
+      "tools": "Інструменти та нові функції EmuDeck",
+      "tips": "Короткі поради та хитрощі",
+      "title": "Демонстрація емуляції"
+    },
+    "aspectRatio": {
+      "original": "Оригінальне співвідношення сторін",
+      "widescreen": " Широкий екран <br /> (Можливі графічні збої.)",
+      "defaultOriginal": " Оригінальне, стандартне",
+      "snesReal": "Справжня роздільна здатність SNES",
+      "smallerBars": " Менші чорні смуги, невелике спотворення по горизонталі"
+    },
+    "plugins": {
+      "passwordCreated": "Пароль створено",
+      "installingWait": "Зачекайте, ми встановлюємо плагін",
+      "installError": "Помилка встановлення плагіна",
+      "installing": "Встановлення {{plugin}}",
+      "installed": "{{plugin}} встановлено"
+    },
+    "AutoMapConfigPage": {
+      "saved": "AutoMap увімкнено для вибраних емуляторів."
+    },
+    "HelpPage": {
+      "title": "Вікі"
+    },
+    "CheckDependenciesPage": {
+      "downloading": "Завантаження залежності",
+      "downloadNotStarting": "Якщо завантаження не почалося, відкрийте це посилання в браузері:",
+      "restart": "Після цього перезапустіть EmuDeck. Якщо проблема не зникне, перезавантажте пристрій.",
+      "checking": "Перевірка залежностей...",
+      "missing": "Бракує залежностей...",
+      "missingBody": "Встановіть наведені нижче програми, вони потрібні для роботи EmuDeck. Після цього перезапустіть EmuDeck. Якщо проблема не зникне, перезавантажте пристрій.",
+      "downloadGit": "Завантажити Git",
+      "installSteam": "Встановити Steam"
+    },
+    "devices": {
+      "mac": "Mac",
+      "steamDeck": "Steam Deck",
+      "steamMachine": "Steam Machine",
+      "steamFrame": "Steam Frame",
+      "steamOSHandheld": "Портативна консоль на SteamOS",
+      "linuxPC": "ПК з Linux",
+      "windowsPC": "ПК з Windows",
+      "windowsHandheld": "Портативна консоль на Windows"
+    },
+    "aria": {
+      "goBack": "Назад",
+      "goNext": "Далі",
+      "waitingCopyGames": "Очікування копіювання ігор",
+      "updateOrReset": "Оновити або скинути конфігурацію",
+      "showLog": "Показати лог",
+      "disabled": "Вимкнено",
+      "closeModal": "Закрити вікно",
+      "addToken": "Додати токен",
+      "zoomIn": "Збільшити",
+      "zoomOut": "Зменшити",
+      "uploadAllSaves": "Вивантажити всі збереження до хмарного сховища",
+      "downloadAllSaves": "Завантажити всі збереження з хмарного сховища",
+      "updateFromDiscover": "Оновити емулятори з крамниці Discover",
+      "updateAppImages": "Оновити AppImage, виконувані файли та програми Windows",
+      "uninstallSaveSync": "Видалити SaveSync",
+      "installSaveSync": "Встановити SaveSync",
+      "testCloudHealth": "Перевірити стан хмари",
+      "startCopyGames": "Почати копіювання ігор",
+      "resetCemuProton": "Скинути стару конфігурацію Cemu Proton",
+      "installCHDTool": "Встановити CHDTool"
+    },
+    "frontends": {
+      "esde": {
+        "desc": "Додайте цей фронтенд до бібліотеки Steam. Радимо для великих колекцій"
+      },
+      "pegasus": {
+        "desc": "Додайте цей фронтенд до бібліотеки Steam. Радимо для великих колекцій. Щоб у темах Pegasus були обкладинки, потрібно запустити парсери EmulationStation"
+      },
+      "steam": {
+        "desc": "Додайте ігри просто до бібліотеки Steam. Радимо для невеликих, ретельно дібраних колекцій"
+      }
+    },
+    "menu": {
+      "app": "EmuDeck",
+      "inspectElement": "Дослідити елемент",
+      "about": "Про EmuDeck",
+      "services": "Служби",
+      "hide": "Сховати EmuDeck",
+      "hideOthers": "Сховати інші",
+      "showAll": "Показати всі",
+      "quit": "Вийти",
+      "edit": "Редагування",
+      "undo": "Скасувати",
+      "redo": "Повторити",
+      "cut": "Вирізати",
+      "copy": "Копіювати",
+      "paste": "Вставити",
+      "selectAll": "Вибрати все",
+      "view": "Вигляд",
+      "reload": "Перезавантажити",
+      "toggleFullScreen": "Повноекранний режим",
+      "toggleDevTools": "Інструменти розробника",
+      "window": "Вікно",
+      "minimize": "Згорнути",
+      "close": "Закрити",
+      "closeWindow": "Закрити",
+      "bringAllToFront": "Усі вікна наперед",
+      "help": "Довідка",
+      "learnMore": "Дізнатися більше",
+      "documentation": "Документація",
+      "community": "Обговорення спільноти",
+      "searchIssues": "Пошук проблем",
+      "file": "Файл",
+      "open": "Відкрити"
+    },
+    "WindowControls": {
+      "minimize": "Згорнути",
+      "maximize": "Розгорнути",
+      "restore": "Відновити",
+      "close": "Закрити"
+    },
+    "PortsPage": {
+      "title": "Порти",
+      "play": "Грати",
+      "installing": "Встановлення…",
+      "uninstalling": "Видалення…",
+      "installError": "Не вдалося встановити",
+      "uninstallError": "Не вдалося видалити",
+      "launchError": "Не вдалося запустити гру",
+      "unavailable": "Ще недоступно для вашої системи"
+    }
+  }
+}

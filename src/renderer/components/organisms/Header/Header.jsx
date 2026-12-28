@@ -13,6 +13,7 @@ import flagEN from 'assets/flags/en.svg';
 import flagES from 'assets/flags/es.svg';
 import flagFR from 'assets/flags/fr.svg';
 import flagIT from 'assets/flags/it.svg';
+import flagUK from 'assets/flags/uk.svg';
 
 function HeaderElectron({ title, bold }) {
   const { t, i18n } = useTranslation();
@@ -50,6 +51,9 @@ function HeaderElectron({ title, bold }) {
     },
     it: {
       nativeName: <img src={flagIT} alt={t('languages.it')} />,
+    },
+    uk: {
+      nativeName: <img src={flagUK} alt={t('languages.uk')} />,
     },
   };
 
